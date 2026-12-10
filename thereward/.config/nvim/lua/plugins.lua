@@ -409,7 +409,7 @@ return {
   {
     "Julian/lean.nvim",
     branch = "main",
-    commit = "950eff1ae00db2b2f35996cb916c1a47254c3c96",
+    commit = "3e37a39482bcbad6519d564477a97b6520c26230",
     ft = "lean",
     dependencies = {
       "neovim/nvim-lspconfig",
