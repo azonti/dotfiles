@@ -151,7 +151,7 @@ return {
   {
     "neovim/nvim-lspconfig",
     branch = "master",
-    commit = "77b7432d4770d23b277d37923e5a08a442d8bb07",
+    commit = "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
     lazy = false,
   },
   {
