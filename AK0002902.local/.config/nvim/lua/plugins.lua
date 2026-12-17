@@ -157,7 +157,7 @@ return {
   {
     "nvimtools/none-ls.nvim",
     branch = "main",
-    commit = "c4b82bb63b13856ba4d6b971b7aad3bb38fc6fe2",
+    commit = "838f6f9df491bf0d3e5afc91866a052ed5d6e680",
     lazy = false,
     dependencies = {
       "nvim-lua/plenary.nvim",
