@@ -207,7 +207,7 @@ return {
   {
     "nvimdev/lspsaga.nvim",
     branch = "main",
-    commit = "cf6fc9473bba1d332eda9887855ea29ed9b37701",
+    commit = "509a0f9ff1f9f976cdab2744393af4a265dca7d5",
     lazy = false,
     keys = {
       { "grci", ":Lspsaga incoming_calls<CR>", mode = "n" },
