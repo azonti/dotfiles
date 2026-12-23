@@ -27,7 +27,7 @@ return {
   {
     "nvim-tree/nvim-web-devicons",
     branch = "master",
-    commit = "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+    commit = "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
     lazy = true,
   },
   {
